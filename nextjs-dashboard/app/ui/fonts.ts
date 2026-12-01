@@ -1,0 +1,9 @@
+/*You can add multiple fonts inside '{}' after import*/
+import { Inter, Lusitana } from 'next/font/google';
+
+ 
+export const inter = Inter({ subsets: ['latin'] });
+export const lusitana = Lusitana({
+  weight: ['400'],
+  subsets: ['latin'],
+});
