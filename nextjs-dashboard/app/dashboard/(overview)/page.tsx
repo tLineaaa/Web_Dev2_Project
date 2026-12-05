@@ -31,7 +31,7 @@ export default async function Page() {
           <RevenueChart />
         </Suspense>
       { /* }  <RevenueChart revenue={revenue}  /> */}
-      { /*  <LatestInvoices latestInvoices={latestInvoices} /> */}
+        <LatestInvoices />
       </div>
     </main>
   );
