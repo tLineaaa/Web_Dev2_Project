@@ -1,4 +1,3 @@
-import { Card } from '@/app/ui/dashboard/cards';
 import RevenueChart from '@/app/ui/dashboard/revenue-chart';
 import CardWrapper from '@/app/ui/dashboard/cards';
 import LatestInvoices from '@/app/ui/dashboard/latest-invoices';
@@ -9,9 +8,6 @@ import { RevenueChartSkeleton, LatestInvoicesSkeleton, CardSkeleton, } from '@/a
 
  
 export default async function Page() {
-  { /* added these consts */}
-{/* }  const revenue = await fetchRevenue(); */}
-{/* }  const latestInvoices = await fetchLatestInvoices(); */}
   const {numberOfInvoices, numberOfCustomers, totalPaidInvoices, totalPendingInvoices,} = await fetchCardData();
   return (
     <main>
@@ -28,10 +24,8 @@ export default async function Page() {
           <RevenueChart />
         </Suspense>
         <Suspense fallback={<LatestInvoicesSkeleton />}>
-          <RevenueChart />
+          <LatestInvoices />
         </Suspense>
-      { /* }  <RevenueChart revenue={revenue}  /> */}
-        <LatestInvoices />
       </div>
     </main>
   );
