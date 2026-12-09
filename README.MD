@@ -8,6 +8,14 @@ The project is based on the ACME Dashboard application and serves as a practical
 
 [View the deployed application](https://web-dev2-project-e08alykbm-linea17.vercel.app/)
 
+### Demo Login
+
+Login credentials to access the application:
+- **Email:** user@nextmail.com
+- **Password:** 123456
+
+These credentials are provided for demonstration and evaluation purposes.
+
 ## Project Structure
 
 The actual Next.js application is located inside the nextjs-dashboard/ directory.
